@@ -1,3 +1,3 @@
 # Modrinth profiles
 
-I don't really know what to write here:)
+I don't really know what to write here :)
